@@ -95,6 +95,9 @@ namespace HelloWorld
             Console.WriteLine("Пока, мир...");
             Console.WriteLine(36.6);
 
+            int New_P = 101;
+
+
         }
     }
 }
